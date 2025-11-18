@@ -1,0 +1,1 @@
+Prototype skeleton. Ask ChatGPT to expand features.
